@@ -21,3 +21,5 @@
 # Vai aparecer pra você entar na sua conta do git já criada e aberta
 ## 10ºPasso:
 ## copie o link do edge e cole no chrome, aí você aperta no botão verde que aparecer e vai aparecer suas informações que você fez no Readme e no terminal, as alterações ficam também salvas na pasta que você criou, nomeou-a e selecionou para salvar tudo o que você fez
+
+# Fim
